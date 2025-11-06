@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Seshu Dasari — Web Developer</title>
+    <meta name="description"
+        content="Seshu Dasari — Web Developer & Python Enthusiast. Portfolio showcasing projects, skills and contact info." />
+    <link rel="icon" href="assets/favicon.ico" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="brand">
+                <h1>Seshu<span class="accent"></span></h1>
+            </div>
+
+            <nav aria-label="Primary">
+                <ul class="nav-links">
+                    <li><a href="#hero">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="controls">
+                <button id="darkModeToggle" aria-label="Toggle theme">🌙</button>
+                <button class="hamburger" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i>
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- mobile menu -->
+        <div class="mobile-menu" hidden>
+            <ul>
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section id="hero" class="panel hero-panel" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-left">
+                    <img class="avatar" src="IMG_2681.JPG" alt="Seshu Dasari — avatar" width="220" height="220"
+                        loading="lazy" />
+                </div>
+                <div class="hero-right">
+                    <h2 id="hero-title">Hi, I'm <span class="name">Seshu Dasari</span></h2>
+                    <p class="tagline">Turning ideas into polished web experiences — Frontend & Python developer.</p>
+                    <div class="hero-ctas">
+                        <a href="seshu_.pdf" class="btn primary" target="_blank" rel="noopener">Download
+                            Resume</a>
+                        <a href="#projects" class="btn ghost">View Projects</a>
+                    </div>
+                    <div class="socials">
+                        <!-- Replace href values with real links -->
+                        <a href="https://linkedin.com/in/seshudasari04" target="_blank" rel="noopener"
+                            aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                                <path
+                                    d="M4.98 3.5C4.98 4.6 4.11 5.5 2.98 5.5 1.85 5.5.98 4.6.98 3.5.98 2.4 1.85 1.5 2.98 1.5 4.11 1.5 4.98 2.4 4.98 3.5zM.5 8.5H4.5V24H.5zM8.5 8.5h3.84v2.1h.05c.53-1 1.82-2.1 3.75-2.1 4.01 0 4.75 2.64 4.75 6.07V24h-4V15.2c0-2.1-.04-4.8-2.9-4.8-2.9 0-3.34 2.26-3.34 4.6V24H8.5z" />
+                            </svg>
+                        </a>
+                        <a href="https://github.com/Seshu2024" target="_blank" rel="noopener" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                                <path
+                                    d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.41 7.86 10.94.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.97-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.26-1.69-1.26-1.69-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.56-.29-5.26-1.28-5.26-5.7 0-1.26.45-2.29 1.18-3.09-.12-.29-.51-1.47.11-3.06 0 0 .97-.31 3.18 1.18a11 11 0 0 1 2.9-.39c.98.01 1.97.13 2.9.39 2.2-1.5 3.17-1.18 3.17-1.18.62 1.59.23 2.77.11 3.06.73.8 1.17 1.83 1.17 3.09 0 4.43-2.71 5.41-5.29 5.69.41.36.78 1.08.78 2.18 0 1.57-.01 2.84-.01 3.23 0 .31.21.66.79.55C20.71 21.41 24 17.09 24 12 24 5.65 18.35.5 12 .5z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:seshu2024@gmail.com" aria-label="Email">
+                            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+                                <path
+                                    d="M1.5 6.75v10.5A2.75 2.75 0 0 0 4.25 20h15.5A2.75 2.75 0 0 0 22.5 17.25V6.75a2.75 2.75 0 0 0-2.75-2.75H4.25A2.75 2.75 0 0 0 1.5 6.75zm3.7-.25h12.6L12 12.6 5.2 6.5z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section id="about" class="panel">
+            <div class="container reveal">
+                <h2>About Me</h2>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>
+                            I’m a Computer Science graduate from BSR Degree College, Tirupati. I build responsive
+                            websites and web apps with a focus on clean UI, performance and maintainable code.
+                        </p>
+                        <ul class="about-list">
+                            <li><strong>Role:</strong> Frontend Developer / Python Enthusiast</li>
+                            <li><strong>Focus:</strong> React, Modern CSS, Django</li>
+                            <li><strong>Looking for:</strong> Junior / Mid-level web dev roles where I can contribute
+                                and grow.</li>
+                        </ul>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>3+</h3>
+                            <p>Projects shipped</p>
+                        </div>
+                        <div class="stat">
+                            <h3>4+</h3>
+                            <p>Technologies</p>
+                        </div>
+                        <div class="stat">
+                            <h3>100%</h3>
+                            <p>Hire-ready mindset</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="panel">
+            <div class="container reveal">
+                <h2>Skills</h2>
+                <div class="skills-groups">
+                    <div class="skill-group">
+                        <h4>Frontend</h4>
+                        <div class="skill-list">
+                            <span class="skill">HTML</span>
+                            <span class="skill">CSS</span>
+                            <span class="skill">JavaScript</span>
+                            <span class="skill">Tailwind</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Backend</h4>
+                        <div class="skill-list">
+                            <span class="skill">Python</span>
+                            <span class="skill">Django</span>
+                            <span class="skill">MySQL</span>
+                        </div>
+                    </div>
+                    <div class="skill-group">
+                        <h4>Tools</h4>
+                        <div class="skill-list">
+                            <span class="skill">Git</span>
+                            <span class="skill">GitHub</span>
+                            <span class="skill">VS Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="panel">
+            <div class="container reveal">
+                <h2>Selected Projects</h2>
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card">
+                        <div class="project-meta">
+                            <h3>Rock vs Mine ML</h3>
+                            <p class="muted">ML classification project</p>
+                        </div>
+                        <p>A lightweight ML pipeline to classify images as rock or mine — focused on preprocessing &
+                            model explainability.</p>
+                        <div class="project-foot">
+                            <div class="badges"><span>Python</span><span>scikit-learn</span></div>
+                            <div class="project-links">
+                                <a href="#" class="btn small" target="_blank" rel="noopener">View Demo</a>
+                                <a href="#" class="btn outline" target="_blank" rel="noopener">View Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card">
+                        <div class="project-meta">
+                            <h3>Portfolio Website</h3>
+                            <p class="muted">This site (responsive)</p>
+                        </div>
+                        <p>Responsive personal website built with clean, accessible HTML/CSS/JS and progressive
+                            enhancement in mind.</p>
+                        <div class="project-foot">
+                            <div class="badges"><span>HTML</span><span>CSS</span><span>JS</span></div>
+                            <div class="project-links">
+                                <a href="#" class="btn small" target="_blank" rel="noopener">Live</a>
+                                <a href="#" class="btn outline" target="_blank" rel="noopener">Code</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card">
+                        <div class="project-meta">
+                            <h3>Landing Page Clone</h3>
+                            <p class="muted">UI/UX focused clone</p>
+                        </div>
+                        <p>Modern landing page with animated components and accessible semantics.</p>
+                        <div class="project-foot">
+                            <div class="badges"><span>HTML</span><span>CSS</span></div>
+                            <div class="project-links">
+                                <a href="#" class="btn small" target="_blank" rel="noopener">Demo</a>
+                                <a href="#" class="btn outline" target="_blank" rel="noopener">Code</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="panel">
+            <div class="container reveal">
+                <h2>Education</h2>
+                <div class="education-timeline">
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div class="edu-card">
+                            <h3>B.Sc. Computer Science</h3>
+                            <p class="muted">BSR Degree College, Tirupati — 2020–2023</p>
+                            <p>Major projects: Final year project on web-based system.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div class="edu-card">
+                            <h3>Intermediate</h3>
+                            <p class="muted">Sri Sai Krupa Junior College — 2018–2020</p>
+                            <p> mathematics & computer science fundamentals.</p>
+                        </div>
+                    </div>
+
+                    <div class="edu-item">
+                        <div class="edu-dot"></div>
+                        <div class="edu-card">
+                            <h3>High School</h3>
+                            <p class="muted">BSR MPL High School — 2016–2018</p>
+                            <p>Strong academic foundation.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="panel">
+            <div class="container reveal">
+                <h2>Contact</h2>
+                <div class="contact-grid">
+                    <form id="contactForm" class="card contact-card" aria-label="Contact form">
+                        <div class="form-row">
+                            <input id="name" name="name" required placeholder="Your name" />
+                            <input id="email" name="email" type="email" required placeholder="Your email" />
+                        </div>
+                        <textarea id="message" name="message" rows="6" required placeholder="Your message"></textarea>
+                        <div class="form-actions">
+                            <button type="submit" class="btn primary">Send message</button>
+                            <div id="formStatus" class="form-status" aria-live="polite"></div>
+                        </div>
+                    </form>
+
+                    <aside class="contact-info card">
+                        <h3>Reach out</h3>
+                        <p>Email: <a href="mailto:seshu2024@gmail.com">seshu2024@gmail.com</a></p>
+                        <p>LinkedIn: <a href="https://linkedin.com/in/seshudasari04" target="_blank"
+                                rel="noopener">seshudasari04</a></p>
+                        <p>GitHub: <a href="https://github.com/Seshu2024" target="_blank" rel="noopener">Seshu2024</a>
+                        </p>
+                        <p>Mobile No: 8919378481</p>
+
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Seshu Dasari • Built with care</p>
+        </div>
+    </footer>
+
+    <!-- EmailJS (replace placeholders) -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
